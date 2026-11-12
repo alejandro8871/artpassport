@@ -12,16 +12,16 @@
 <body>
 <header class="site"><div class="wrap">
   <a class="brand" href="index.html"><img src="assets/icon-192.png" alt=""><span>Art Passport</span></a>
-  <nav class="links"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="es/privacidad.html" lang="es">Español</a></nav>
+  <nav class="links"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a class="lang" href="es/privacidad.html" lang="es">Español</a></nav>
 </div></header>
 <main><div class="wrap">
-<p class="eyebrow">Legal</p>
+<article class="sheet"><p class="eyebrow">Legal</p>
 <h1>Privacy Policy</h1>
 <p class="meta">Effective November 12, 2026 · Data controller: Alejandro Reynoso Gamez (Toshi Company), Mexico · Contact: <a href="mailto:artpassport.support@gmail.com">artpassport.support@gmail.com</a></p>
 
 <p>Art Passport keeps the artworks you have seen, with your own photos, the museum and the day. This policy explains what data the app uses, why, and how you can delete it. We do not sell your data and the app has no ads.</p>
 
-<h2>1. Data we collect</h2>
+<h2>Data we collect</h2>
 <div class="table-scroll"><table>
 <tr><th>Data</th><th>Why</th><th>Where it is kept</th></tr>
 <tr><td>Email and password</td><td>Create your account and sign in</td><td>Supabase Auth (the password is stored as a hash)</td></tr>
@@ -36,10 +36,10 @@
 </table></div>
 <p>We do not use advertising, usage analytics or tracking. Apart from Supabase, the only third-party SDKs in the app are Firebase Crashlytics (crash reports), Google Sign-In (only if you choose it) and RevenueCat (only for subscriptions).</p>
 
-<h2>2. Identifying artworks with AI</h2>
+<h2>Identifying artworks with AI</h2>
 <p>When you ask the app to identify an artwork, it sends a <strong>reduced copy of that photo</strong> to our server, which sends it to <strong>Google Gemini</strong> to suggest which artwork it is. Your location, notes and other photos are not sent. Guides, explanations and information about cultural places are generated from public data (for example Wikidata) and <strong>do not include your personal data</strong>. Your “Art DNA” summary sends only aggregate counts of your collection, never photos or notes. AI identifications are suggestions: you decide what is right.</p>
 
-<h2>3. Who we share data with</h2>
+<h2>Who we share data with</h2>
 <ul>
 <li><strong>Supabase</strong>: database, sign-in and photo storage (processor).</li>
 <li><strong>Google (Gemini API)</strong>: only the photo you ask to identify, to produce the suggestion.</li>
@@ -51,10 +51,10 @@
 </ul>
 <p>Data is processed in the United States by these providers. We do not sell your data and do not share it for advertising.</p>
 
-<h2>4. How long we keep it</h2>
+<h2>How long we keep it</h2>
 <p>As long as your account exists. When you delete your account we delete your photos and all your personal data right away. Encrypted backups may keep a copy for up to 30 days before it is overwritten.</p>
 
-<h2>5. Your rights and deleting your account</h2>
+<h2>Your rights and deleting your account</h2>
 <ul>
 <li><strong>In the app:</strong> Profile → Delete account. Your account, photos, memories, visits and notes are permanently deleted.</li>
 <li><strong>Without the app:</strong> follow the steps on <a href="delete-account.html">Delete your account</a>.</li>
@@ -62,16 +62,17 @@
 <li>You can ask to access, correct, delete or object to the use of your data by writing to <a href="mailto:artpassport.support@gmail.com">artpassport.support@gmail.com</a> from your account's email. We answer within 20 business days.</li>
 </ul>
 
-<h2>6. Security</h2>
+<h2>Security</h2>
 <p>Connections are encrypted (HTTPS). Each account can only read its own data and photos (row level security). The keys of the AI services are never inside the app.</p>
 
-<h2>7. Children</h2>
+<h2>Children</h2>
 <p>Art Passport is not directed to children under 13, and we do not knowingly collect their data.</p>
 
-<h2>8. Changes</h2>
-<p>If we change this policy we will update the date above and tell you in the app when the change is significant.</p>
+<h2>Changes</h2>
+<p>If we change this policy we will update the date above and tell you in the app when the change is significant.</p></article>
 </div></main>
 <footer class="site"><div class="wrap">
+  <span class="sig">Art Passport</span>
   <span>Made by Toshi Company · Mexico</span>
   <a href="mailto:artpassport.support@gmail.com">artpassport.support@gmail.com</a>
 </div></footer>
