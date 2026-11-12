@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Art Passport</title>
+<meta name="description" content="How Art Passport collects, uses and protects your data.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" hreflang="es" href="es/privacidad.html">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/icon-192.png" alt=""><span>Art Passport</span></a>
+  <nav class="links"><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a><a href="es/privacidad.html" lang="es">Español</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="eyebrow">Legal</p>
+<h1>Privacy Policy</h1>
+<p class="meta">Effective November 12, 2026 · Data controller: Alejandro Reynoso Gamez (Toshi Company), Mexico · Contact: <a href="mailto:artpassport.support@gmail.com">artpassport.support@gmail.com</a></p>
+
+<p>Art Passport keeps the artworks you have seen, with your own photos, the museum and the day. This policy explains what data the app uses, why, and how you can delete it. We do not sell your data and the app has no ads.</p>
+
+<h2>1. Data we collect</h2>
+<div class="table-scroll"><table>
+<tr><th>Data</th><th>Why</th><th>Where it is kept</th></tr>
+<tr><td>Email and password</td><td>Create your account and sign in</td><td>Supabase Auth (the password is stored as a hash)</td></tr>
+<tr><td>If you sign in with Google: your Google email and name</td><td>Create your account without a password</td><td>Supabase Auth. Google does not give us access to your photos, contacts or other data</td></tr>
+<tr><td>Display name (optional)</td><td>Show it in your profile</td><td>Art Passport database (Supabase)</td></tr>
+<tr><td>Your artwork photos</td><td>Your personal collection</td><td>Private storage (Supabase Storage); only your account can read them</td></tr>
+<tr><td>Your memories: title, artist, notes, museum, visit date, favorites</td><td>Organize your collection</td><td>Database, private to your account</td></tr>
+<tr><td>Photo metadata: capture date and time, time zone and a fingerprint (hash) of the file</td><td>Suggest the visit date and spot repeated photos</td><td>Database, private to your account. <strong>We do not read or store the GPS location of your photos.</strong></td></tr>
+<tr><td>Daily AI usage counters and a log of new photos from the last 7 days (date and an identifier only)</td><td>Apply the daily AI limits and the free plan's weekly photo limit</td><td>Database, private to your account</td></tr>
+<tr><td>If you subscribe: product, dates and subscription status</td><td>Give you the paid plan and know when it renews or ends</td><td>Art Passport database and RevenueCat. <strong>Google Play processes the payment; we never receive your card details.</strong></td></tr>
+<tr><td>Crash reports: what failed, device model, Android version, app version and an installation identifier</td><td>Find and fix bugs</td><td>Firebase Crashlytics (Google). They do not include your photos, notes, email or location</td></tr>
+</table></div>
+<p>We do not use advertising, usage analytics or tracking. Apart from Supabase, the only third-party SDKs in the app are Firebase Crashlytics (crash reports), Google Sign-In (only if you choose it) and RevenueCat (only for subscriptions).</p>
+
+<h2>2. Identifying artworks with AI</h2>
+<p>When you ask the app to identify an artwork, it sends a <strong>reduced copy of that photo</strong> to our server, which sends it to <strong>Google Gemini</strong> to suggest which artwork it is. Your location, notes and other photos are not sent. Guides, explanations and information about cultural places are generated from public data (for example Wikidata) and <strong>do not include your personal data</strong>. Your “Art DNA” summary sends only aggregate counts of your collection, never photos or notes. AI identifications are suggestions: you decide what is right.</p>
+
+<h2>3. Who we share data with</h2>
+<ul>
+<li><strong>Supabase</strong>: database, sign-in and photo storage (processor).</li>
+<li><strong>Google (Gemini API)</strong>: only the photo you ask to identify, to produce the suggestion.</li>
+<li><strong>Wikidata / Wikimedia</strong>: only lookups about public artworks and places, without personal data.</li>
+<li><strong>Google (Firebase Crashlytics)</strong>: technical reports when the app crashes.</li>
+<li><strong>Google (Sign in with Google)</strong>: only if you choose it.</li>
+<li><strong>Google Play</strong>: charges the subscription if you choose the paid plan.</li>
+<li><strong>RevenueCat</strong>: checks your subscription status with Google Play. It receives your Art Passport account identifier and the purchase data, not your photos, notes or email.</li>
+</ul>
+<p>Data is processed in the United States by these providers. We do not sell your data and do not share it for advertising.</p>
+
+<h2>4. How long we keep it</h2>
+<p>As long as your account exists. When you delete your account we delete your photos and all your personal data right away. Encrypted backups may keep a copy for up to 30 days before it is overwritten.</p>
+
+<h2>5. Your rights and deleting your account</h2>
+<ul>
+<li><strong>In the app:</strong> Profile → Delete account. Your account, photos, memories, visits and notes are permanently deleted.</li>
+<li><strong>Without the app:</strong> follow the steps on <a href="delete-account.html">Delete your account</a>.</li>
+<li><strong>Copy of your data:</strong> Profile → Export my data gives you a ZIP with your photos and everything you wrote.</li>
+<li>You can ask to access, correct, delete or object to the use of your data by writing to <a href="mailto:artpassport.support@gmail.com">artpassport.support@gmail.com</a> from your account's email. We answer within 20 business days.</li>
+</ul>
+
+<h2>6. Security</h2>
+<p>Connections are encrypted (HTTPS). Each account can only read its own data and photos (row level security). The keys of the AI services are never inside the app.</p>
+
+<h2>7. Children</h2>
+<p>Art Passport is not directed to children under 13, and we do not knowingly collect their data.</p>
+
+<h2>8. Changes</h2>
+<p>If we change this policy we will update the date above and tell you in the app when the change is significant.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+  <span>Made by Toshi Company · Mexico</span>
+  <a href="mailto:artpassport.support@gmail.com">artpassport.support@gmail.com</a>
+</div></footer>
+</body>
+</html>
