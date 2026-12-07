@@ -33,11 +33,13 @@
 <tr><td>Contadores diarios de uso de IA y registro de fotos nuevas de los últimos 7 días (solo fecha e identificador)</td><td>Aplicar los límites diarios de IA y el límite semanal de fotos del plan gratis</td><td>Base de datos, privada por cuenta</td></tr>
 <tr><td>Si te suscribes: producto, fechas y estado de la suscripción</td><td>Darte el plan de pago y saber cuándo se renueva o vence</td><td>Base de datos de Art Passport y RevenueCat. <strong>El pago lo procesa Google Play; nunca recibimos los datos de tu tarjeta.</strong></td></tr>
 <tr><td>Informes de fallos: qué falló, modelo del equipo, versión de Android, versión de la app y un identificador de instalación</td><td>Encontrar y corregir errores</td><td>Firebase Crashlytics (Google). No incluyen tus fotos, notas, correo ni ubicación</td></tr>
+<tr><td>Si reportas un texto de la IA: lo que se mostró, tu motivo y tu nota opcional</td><td>Revisarlo y mejorar la IA</td><td>Base de datos; solo nosotros podemos leerlo</td></tr>
 </table></div>
 <p>No usamos publicidad, analítica de uso ni rastreo. Además de Supabase, los únicos SDK de terceros en la app son Firebase Crashlytics (informes de fallos), Inicio de sesión con Google (solo si lo eliges) y RevenueCat (solo para suscripciones).</p>
 
 <h2>Identificación de obras con IA</h2>
 <p>Cuando pides identificar una obra, la app envía una <strong>copia reducida de esa foto</strong> a nuestro servidor, y este la envía a <strong>Google Gemini</strong> para sugerir qué obra es. No se envía tu ubicación, tus notas ni tus otras fotos. Las guías, explicaciones e información de lugares culturales se generan con datos públicos (por ejemplo Wikidata) y <strong>no incluyen tus datos personales</strong>. Tu resumen “Art DNA” solo envía conteos agregados de tu colección, nunca fotos ni notas. Las identificaciones con IA son sugerencias: tú decides qué es correcto.</p>
+<p><strong>Primero te preguntamos.</strong> Ninguna foto se envía a la IA hasta que tocas “Aceptar y continuar” la primera vez que identificas una obra; guardamos la fecha en que aceptaste. Puedes apagarlo cuando quieras en Perfil → Identificar obras con IA y seguir guardando fotos y escribiendo sus datos tú. Los filtros de seguridad de Google están activos en cada petición, y puedes reportar cualquier texto escrito por la IA desde la app (“Reportar”); el reporte guarda lo que se mostró, tu motivo y tu nota opcional para que lo revisemos.</p>
 
 <h2>Con quién compartimos datos</h2>
 <ul>

@@ -33,11 +33,13 @@
 <tr><td>Daily AI usage counters and a log of new photos from the last 7 days (date and an identifier only)</td><td>Apply the daily AI limits and the free plan's weekly photo limit</td><td>Database, private to your account</td></tr>
 <tr><td>If you subscribe: product, dates and subscription status</td><td>Give you the paid plan and know when it renews or ends</td><td>Art Passport database and RevenueCat. <strong>Google Play processes the payment; we never receive your card details.</strong></td></tr>
 <tr><td>Crash reports: what failed, device model, Android version, app version and an installation identifier</td><td>Find and fix bugs</td><td>Firebase Crashlytics (Google). They do not include your photos, notes, email or location</td></tr>
+<tr><td>If you report AI-written text: what was shown, your reason and optional note</td><td>Review it and improve the AI</td><td>Database; only we can read it</td></tr>
 </table></div>
 <p>We do not use advertising, usage analytics or tracking. Apart from Supabase, the only third-party SDKs in the app are Firebase Crashlytics (crash reports), Google Sign-In (only if you choose it) and RevenueCat (only for subscriptions).</p>
 
 <h2>Identifying artworks with AI</h2>
 <p>When you ask the app to identify an artwork, it sends a <strong>reduced copy of that photo</strong> to our server, which sends it to <strong>Google Gemini</strong> to suggest which artwork it is. Your location, notes and other photos are not sent. Guides, explanations and information about cultural places are generated from public data (for example Wikidata) and <strong>do not include your personal data</strong>. Your “Art DNA” summary sends only aggregate counts of your collection, never photos or notes. AI identifications are suggestions: you decide what is right.</p>
+<p><strong>We ask first.</strong> No photo is sent to the AI until you tap “Accept and continue” the first time you identify an artwork; we keep the date you accepted. You can turn it off at any time in Profile → Identify artworks with AI, and still save photos and write their details yourself. Google's safety filters are on for every request, and you can report any AI-written text from the app (“Report”); a report keeps what was shown, your reason and your optional note so we can review it.</p>
 
 <h2>Who we share data with</h2>
 <ul>
